@@ -1,0 +1,52 @@
+{
+  "agency": {
+    "name": "Cattleya SER",
+    "phone": "573134979071",
+    "displayPhone": "+57 313 497 9071",
+    "contactUrl": "https://www.cattleyaser.com.co/contacto/",
+    "directoryUrl": "https://pereira.travel/operadores-y-agencias-de-viajes/",
+    "rnt": "40543",
+    "checkedAt": "2026-11-29"
+  },
+  "tours": [
+    {
+      "id": "frailes",
+      "title": "Cascada Los Frailes",
+      "category": "Naturaleza",
+      "location": "Cuenca alta del río Otún",
+      "description": "Una caminata por el bosque subandino de La Suiza hasta la Cascada Los Frailes.",
+      "durationHours": 7,
+      "capacity": 10,
+      "rates": [620000, 450000, 350000, 320000, 280000],
+      "stops": ["Pereira", "La Florida", "La Suiza", "Cascada Los Frailes"],
+      "image": "/images/otun.jpg",
+      "sourceUrl": "https://www.cattleyaser.com.co/actividades/cascada-los-frailes/"
+    },
+    {
+      "id": "pastora",
+      "title": "Tour La Pastora",
+      "category": "Naturaleza",
+      "location": "Parque Regional Natural Ucumarí",
+      "description": "Recorre a pie el bosque andino desde El Cedral hasta La Pastora, en el Parque Regional Natural Ucumarí.",
+      "durationHours": 7,
+      "capacity": 10,
+      "rates": [750000, 480000, 380000, 350000, 320000],
+      "stops": ["Pereira", "La Florida", "El Cedral", "La Pastora"],
+      "image": "/images/wildlife.jpg",
+      "sourceUrl": "https://www.cattleyaser.com.co/actividades/tour-privado-la-pastora/"
+    },
+    {
+      "id": "cafe-termales",
+      "title": "Café y termales",
+      "category": "Café y descanso",
+      "location": "Dosquebradas y Santa Rosa de Cabal",
+      "description": "Combina una visita a la Finca Vista Hermosa con una parada en los termales de Santa Rosa de Cabal.",
+      "durationHours": 7,
+      "capacity": 10,
+      "rates": [770000, 520000, 460000, 400000, 370000],
+      "stops": ["Pereira", "Finca Vista Hermosa (Dosquebradas)", "Termales de Santa Rosa de Cabal", "Pereira"],
+      "image": "/images/thermals.jpg",
+      "sourceUrl": "https://www.cattleyaser.com.co/actividades/experiencia-de-cafe-termales/"
+    }
+  ]
+}
