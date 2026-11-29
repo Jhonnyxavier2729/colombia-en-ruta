@@ -1,0 +1,130 @@
+{
+  "operators": [
+    {
+      "id": "cattleya",
+      "name": "Cattleya SER",
+      "phone": "573134979071",
+      "contactSourceUrl": "https://www.cattleyaser.com.co/contacto/"
+    },
+    {
+      "id": "parceros",
+      "name": "Parceros Group",
+      "phone": "573115459809",
+      "contactSourceUrl": "https://parcerosgroup.com/contacto/"
+    },
+    {
+      "id": "territorio",
+      "name": "Territorio Explora",
+      "phone": "573113737459",
+      "contactSourceUrl": "https://territorioexplora.com.co/turismo-nevado-santa-isabel-2/"
+    },
+    {
+      "id": "sendero",
+      "name": "El Sendero",
+      "phone": "573013130648",
+      "contactSourceUrl": "https://www.elsendero.com.co/terms-and-conditions"
+    }
+  ],
+  "tours": [
+    {
+      "id": "frailes",
+      "operatorId": "cattleya",
+      "title": "Cascada Los Frailes",
+      "category": "Naturaleza",
+      "location": "Cuenca alta del río Otún",
+      "description": "Una caminata por el bosque subandino de La Suiza hasta la Cascada Los Frailes.",
+      "duration": "7 horas",
+      "capacity": 10,
+      "price": { "kind": "tiers", "rates": [620000, 450000, 350000, 320000, 280000] },
+      "stops": ["Pereira", "La Florida", "La Suiza", "Cascada Los Frailes"],
+      "image": "/images/otun.jpg",
+      "sourceUrl": "https://www.cattleyaser.com.co/actividades/cascada-los-frailes/",
+      "mapQuery": "Cascada Los Frailes, Pereira, Risaralda, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sCascada+Los+Frailes,+Pereira,+Risaralda,+Colombia!6i12!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-11-29"
+    },
+    {
+      "id": "pastora",
+      "operatorId": "cattleya",
+      "title": "Tour La Pastora",
+      "category": "Naturaleza",
+      "location": "Parque Regional Natural Ucumarí",
+      "description": "Recorre a pie el bosque andino desde El Cedral hasta La Pastora, en el Parque Regional Natural Ucumarí.",
+      "duration": "7 horas",
+      "capacity": 10,
+      "price": { "kind": "tiers", "rates": [750000, 480000, 380000, 350000, 320000] },
+      "stops": ["Pereira", "La Florida", "El Cedral", "La Pastora"],
+      "image": "/images/wildlife.jpg",
+      "sourceUrl": "https://www.cattleyaser.com.co/actividades/tour-privado-la-pastora/",
+      "mapQuery": "La Pastora, Parque Regional Natural Ucumarí, Pereira, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sLa+Pastora,+Parque+Regional+Natural+Ucumar%C3%AD,+Pereira,+Colombia!6i12!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-11-29"
+    },
+    {
+      "id": "cafe-termales",
+      "operatorId": "cattleya",
+      "title": "Café y termales",
+      "category": "Café y descanso",
+      "location": "Dosquebradas y Santa Rosa de Cabal",
+      "description": "Combina una visita a la Finca Vista Hermosa con una parada en los termales de Santa Rosa de Cabal.",
+      "duration": "7 horas",
+      "capacity": 10,
+      "price": { "kind": "tiers", "rates": [770000, 520000, 460000, 400000, 370000] },
+      "stops": ["Pereira", "Finca Vista Hermosa (Dosquebradas)", "Termales de Santa Rosa de Cabal", "Pereira"],
+      "image": "/images/thermals.jpg",
+      "sourceUrl": "https://www.cattleyaser.com.co/actividades/experiencia-de-cafe-termales/",
+      "mapQuery": "Termales de Santa Rosa de Cabal, Risaralda, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sTermales+de+Santa+Rosa+de+Cabal,+Risaralda,+Colombia!6i12!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-11-29"
+    },
+    {
+      "id": "cocora-parceros",
+      "operatorId": "parceros",
+      "title": "Valle de Cocora, Salento y Filandia",
+      "category": "Pueblos y paisaje",
+      "location": "Quindío, con salida desde Pereira",
+      "description": "Visita las palmas de cera del Valle de Cocora y recorre los pueblos cafeteros de Salento y Filandia.",
+      "duration": "8–10 horas",
+      "price": { "kind": "ask" },
+      "stops": ["Pereira", "Valle de Cocora", "Salento", "Filandia", "Pereira"],
+      "image": "/images/cocora.jpg",
+      "sourceUrl": "https://parcerosgroup.com/tour-valle-de-cocora-salento-filandia-desde-pereira/",
+      "mapQuery": "Valle de Cocora, Salento, Quindío, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sValle+de+Cocora,+Salento,+Quind%C3%ADo,+Colombia!6i12!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-11-29"
+    },
+    {
+      "id": "laguna-verde",
+      "operatorId": "territorio",
+      "title": "Laguna Verde, PNN Los Nevados",
+      "category": "Alta montaña",
+      "location": "Parque Nacional Natural Los Nevados",
+      "description": "Explora el páramo de Los Nevados en un recorrido de alta montaña hasta el mirador de Laguna Verde.",
+      "duration": "1 día",
+      "price": { "kind": "from", "amount": 439000, "minGroup": 4, "surcharge": 49000 },
+      "stops": ["Pereira", "Centro de Visitantes El Cisne", "Mirador de Laguna Verde", "Pereira"],
+      "image": "/images/nevados.jpg",
+      "sourceUrl": "https://territorioexplora.com.co/turismo-nevado-santa-isabel-2/",
+      "mapQuery": "Centro de Visitantes El Cisne, Parque Nacional Natural Los Nevados, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sCentro+de+Visitantes+El+Cisne,+Parque+Nacional+Natural+Los+Nevados,+Colombia!6i12!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-11-29"
+    },
+    {
+      "id": "laguna-otun",
+      "operatorId": "sendero",
+      "title": "Laguna del Otún en Los Nevados",
+      "category": "Alta montaña",
+      "location": "Parque Nacional Natural Los Nevados",
+      "description": "Excursión privada por el páramo hasta el mirador de la Laguna del Otún, con recogida en Pereira o Manizales.",
+      "duration": "1 día",
+      "capacity": 12,
+      "price": { "kind": "tiers", "rates": [1620000, 960000, 750000, 610000] },
+      "stops": ["Pereira", "Potosí", "Mirador La Asomadera", "Pereira"],
+      "image": "/images/laguna-otun.jpg",
+      "sourceUrl": "https://www.elsendero.com.co/trekking-colombia/laguna-del-otun-hike",
+      "mapQuery": "Laguna del Otún, Risaralda, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sLaguna+del+Ot%C3%BAn,+Risaralda,+Colombia!6i12!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-11-29"
+    }
+  ]
+}
