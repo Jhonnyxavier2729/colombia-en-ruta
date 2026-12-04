@@ -1,0 +1,40 @@
+{
+  "categories": {
+    "Naturaleza": "Nature",
+    "Café y descanso": "Coffee and relaxation",
+    "Pueblos y paisaje": "Towns and landscapes",
+    "Alta montaña": "High mountains",
+    "Playa y mar": "Beach and sea"
+  },
+  "regions": {
+    "eje-cafetero": { "name": "Coffee Region", "blurb": "Cloud forest, wax palms, hot springs and páramo, a few hours from Pereira." },
+    "antioquia": { "name": "Antioquia", "blurb": "Towns with painted zócalos and the Guatapé reservoir, about two hours from Medellín." },
+    "cartagena": { "name": "Cartagena", "blurb": "The Rosario Islands and Barú: reef, clear water and a boat ride from the coast." },
+    "santa-marta": { "name": "Santa Marta", "blurb": "Tayrona National Park, where the Sierra Nevada meets the Caribbean Sea." },
+    "san-andres": { "name": "San Andrés", "blurb": "The sea of seven colors and its cays, in the island Caribbean." }
+  },
+  "tours": {
+    "frailes": { "title": "Los Frailes Waterfall", "location": "Upper Otún river basin", "description": "A hike through the sub-Andean forest of La Suiza to the Los Frailes Waterfall.", "duration": "7 hours" },
+    "pastora": { "title": "La Pastora Tour", "location": "Ucumarí Regional Natural Park", "description": "Walk through Andean forest from El Cedral to La Pastora, in Ucumarí Regional Natural Park.", "duration": "7 hours" },
+    "cafe-termales": { "title": "Coffee and hot springs", "location": "Dosquebradas and Santa Rosa de Cabal", "description": "A visit to the Vista Hermosa coffee farm combined with a stop at the Santa Rosa de Cabal hot springs.", "duration": "7 hours", "stops": ["Pereira", "Vista Hermosa farm (Dosquebradas)", "Santa Rosa de Cabal hot springs", "Pereira"] },
+    "cocora-parceros": { "title": "Cocora Valley, Salento and Filandia", "location": "Quindío, departing from Pereira", "description": "See the wax palms of the Cocora Valley and walk the coffee towns of Salento and Filandia.", "duration": "8–10 hours", "stops": ["Pereira", "Cocora Valley", "Salento", "Filandia", "Pereira"] },
+    "laguna-verde": { "title": "Laguna Verde, Los Nevados National Park", "location": "Los Nevados National Natural Park", "description": "Explore the Los Nevados páramo on a high-mountain trip to the Laguna Verde viewpoint.", "duration": "1 day", "stops": ["Pereira", "El Cisne Visitor Center", "Laguna Verde viewpoint", "Pereira"] },
+    "laguna-otun": { "title": "Otún Lagoon in Los Nevados", "location": "Los Nevados National Natural Park", "description": "A private trip across the páramo to the Otún Lagoon viewpoint, with pickup in Pereira or Manizales.", "duration": "1 day", "stops": ["Pereira", "Potosí", "La Asomadera viewpoint", "Pereira"] },
+    "rosario-4-islas": { "title": "4 Rosario Islands Tour", "location": "Rosario Islands and Barú, Bolívar", "description": "Bus to Barú and a boat around the Rosario Islands, with snorkeling on the reef, Isla Cholón, Agua Azul and lunch at Playa Tranquila.", "duration": "Full day, 8:00 to 15:30", "priceNote": "Does not include the Oceanarium entrance or drinks on the islands." },
+    "guatape-penol": { "title": "Guatapé and El Peñol Rock", "location": "Guatapé and El Peñol, Antioquia", "description": "A day at the reservoir: El Peñol Rock, the town of El Peñol, Guatapé's streets of painted zócalos and a boat ride, with breakfast and lunch.", "duration": "10 hours", "priceNote": "Climbing El Peñol Rock is paid separately at the ticket office.", "stops": ["Medellín", "Marinilla", "El Peñol", "El Peñol Rock", "Guatapé", "Boat ride on the reservoir"] },
+    "playa-cristal": { "title": "Playa Cristal by boat", "location": "Tayrona National Natural Park, Magdalena", "description": "A boat from Santa Marta bay to Playa Cristal, in Tayrona, to swim and snorkel. Park insurance included.", "duration": "Full day, 10:00 to 16:00", "priceNote": "Lunch and drinks not included. Children under 5 pay only the park insurance.", "stops": ["Santa Marta bay", "Playa Cristal", "Return to Taganga or Santa Marta"] },
+    "johnny-cay-acuario": { "title": "Johnny Cay and the Aquarium", "location": "San Andrés Island", "description": "A boat trip to two cays: the beach and regional park of Johnny Cay, and the Aquarium area (Rose Cay).", "duration": "Schedule set on confirmation", "priceNote": "Check whether the Johnny Cay park entry and pier fees are included.", "stops": ["San Andrés pier", "Johnny Cay", "Aquarium (Rose Cay)", "San Andrés pier"] }
+  },
+  "photos": {
+    "frailes": { "caption": "Trail in Otún Quimbaya Sanctuary (regional reference)", "alt": "Trail between trees in Otún Quimbaya Sanctuary" },
+    "pastora": { "caption": "Cauca guan in Otún Quimbaya, local wildlife", "alt": "Cauca guan among the vegetation of Otún Quimbaya Sanctuary" },
+    "cafe-termales": { "caption": "Santa Rosa de Cabal hot springs", "alt": "Hot springs waterfall between slopes covered in vegetation" },
+    "cocora-parceros": { "caption": "Cocora Valley (reference image)", "alt": "Wax palms in the Cocora Valley landscape" },
+    "laguna-verde": { "caption": "Los Nevados National Natural Park (regional reference, not Laguna Verde)", "alt": "Mountain landscape in Los Nevados National Natural Park" },
+    "laguna-otun": { "caption": "Otún Lagoon (reference image)", "alt": "High-mountain lagoon surrounded by páramo" },
+    "rosario-4-islas": { "caption": "Rosario Islands (reference image)", "alt": "Small island with palm trees on the calm sea of the Rosario Islands" },
+    "guatape-penol": { "caption": "El Peñol Rock and reservoir from a drone", "alt": "Aerial view of El Peñol Rock and its staircase, surrounded by the Guatapé reservoir" },
+    "playa-cristal": { "caption": "Playa Cristal, Tayrona Park", "alt": "Playa Cristal bay with boats and green hills, seen between cacti" },
+    "johnny-cay-acuario": { "caption": "Johnny Cay from the sea", "alt": "Cay with palm trees surrounded by turquoise water in San Andrés" }
+  }
+}

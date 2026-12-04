@@ -23,6 +23,30 @@
       "name": "El Sendero",
       "phone": "573013130648",
       "contactSourceUrl": "https://www.elsendero.com.co/terms-and-conditions"
+    },
+    {
+      "id": "cartagena-tours",
+      "name": "Cartagena Tours",
+      "phone": "573019719967",
+      "contactSourceUrl": "https://cartagena-tours.co/tour-4-islas-del-rosario-cartagena/"
+    },
+    {
+      "id": "colombia-de-lujo",
+      "name": "Colombia de Lujo",
+      "phone": "573103968381",
+      "contactSourceUrl": "https://www.colombiadelujo.com/toures/tour-guatape/"
+    },
+    {
+      "id": "chez-boaz",
+      "name": "Chez Boaz Tours",
+      "phone": "573247387957",
+      "contactSourceUrl": "https://chezboaztours.com/tours/tour-playa-cristal-santa-marta/"
+    },
+    {
+      "id": "awm-johnnycay",
+      "name": "JohnnyCay.com (AWM Travel)",
+      "phone": "573337694175",
+      "contactSourceUrl": "https://johnnycay.com/tour/johnny-cay-tour-acuario-san-andres"
     }
   ],
   "tours": [
@@ -35,13 +59,36 @@
       "description": "Una caminata por el bosque subandino de La Suiza hasta la Cascada Los Frailes.",
       "duration": "7 horas",
       "capacity": 10,
-      "price": { "kind": "tiers", "rates": [620000, 450000, 350000, 320000, 280000] },
-      "stops": ["Pereira", "La Florida", "La Suiza", "Cascada Los Frailes"],
+      "price": {
+        "kind": "tiers",
+        "rates": [
+          620000,
+          450000,
+          350000,
+          320000,
+          280000
+        ]
+      },
+      "stops": [
+        "Pereira",
+        "La Florida",
+        "La Suiza",
+        "Cascada Los Frailes"
+      ],
       "image": "/images/otun.jpg",
       "sourceUrl": "https://www.cattleyaser.com.co/actividades/cascada-los-frailes/",
       "mapQuery": "Cascada Los Frailes, Pereira, Risaralda, Colombia",
       "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sCascada+Los+Frailes,+Pereira,+Risaralda,+Colombia!6i12!3m1!1ses!5m1!1ses",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-29",
+      "regionId": "eje-cafetero",
+      "rating": {
+        "source": "Google Maps",
+        "place": "Cascada Los Frailes",
+        "value": 4.8,
+        "count": 113,
+        "url": "https://www.google.com/maps/place/Cascada+Los+Frailes/@4.7353755,-75.5613574,17z",
+        "checkedAt": "2026-12-04"
+      }
     },
     {
       "id": "pastora",
@@ -52,13 +99,36 @@
       "description": "Recorre a pie el bosque andino desde El Cedral hasta La Pastora, en el Parque Regional Natural Ucumarí.",
       "duration": "7 horas",
       "capacity": 10,
-      "price": { "kind": "tiers", "rates": [750000, 480000, 380000, 350000, 320000] },
-      "stops": ["Pereira", "La Florida", "El Cedral", "La Pastora"],
+      "price": {
+        "kind": "tiers",
+        "rates": [
+          750000,
+          480000,
+          380000,
+          350000,
+          320000
+        ]
+      },
+      "stops": [
+        "Pereira",
+        "La Florida",
+        "El Cedral",
+        "La Pastora"
+      ],
       "image": "/images/wildlife.jpg",
       "sourceUrl": "https://www.cattleyaser.com.co/actividades/tour-privado-la-pastora/",
       "mapQuery": "La Pastora, Parque Regional Natural Ucumarí, Pereira, Colombia",
       "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sLa+Pastora,+Parque+Regional+Natural+Ucumar%C3%AD,+Pereira,+Colombia!6i12!3m1!1ses!5m1!1ses",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-29",
+      "regionId": "eje-cafetero",
+      "rating": {
+        "source": "Google Maps",
+        "place": "La Pastora (Parque Regional Natural Ukumarí)",
+        "value": 4.8,
+        "count": 151,
+        "url": "https://www.google.com/maps/place/La+Pastora+(Parque+Regional+Natural+Ukumar%C3%AD)/@4.707931,-75.4928353,17z",
+        "checkedAt": "2026-12-04"
+      }
     },
     {
       "id": "cafe-termales",
@@ -69,13 +139,36 @@
       "description": "Combina una visita a la Finca Vista Hermosa con una parada en los termales de Santa Rosa de Cabal.",
       "duration": "7 horas",
       "capacity": 10,
-      "price": { "kind": "tiers", "rates": [770000, 520000, 460000, 400000, 370000] },
-      "stops": ["Pereira", "Finca Vista Hermosa (Dosquebradas)", "Termales de Santa Rosa de Cabal", "Pereira"],
+      "price": {
+        "kind": "tiers",
+        "rates": [
+          770000,
+          520000,
+          460000,
+          400000,
+          370000
+        ]
+      },
+      "stops": [
+        "Pereira",
+        "Finca Vista Hermosa (Dosquebradas)",
+        "Termales de Santa Rosa de Cabal",
+        "Pereira"
+      ],
       "image": "/images/thermals.jpg",
       "sourceUrl": "https://www.cattleyaser.com.co/actividades/experiencia-de-cafe-termales/",
       "mapQuery": "Termales de Santa Rosa de Cabal, Risaralda, Colombia",
       "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sTermales+de+Santa+Rosa+de+Cabal,+Risaralda,+Colombia!6i12!3m1!1ses!5m1!1ses",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-29",
+      "regionId": "eje-cafetero",
+      "rating": {
+        "source": "Google Maps",
+        "place": "Termales Santa Rosa de Cabal",
+        "value": 4.6,
+        "count": 22605,
+        "url": "https://www.google.com/maps/place/Termales+Santa+Rosa+de+Cabal/@4.8376505,-75.5489374,17z",
+        "checkedAt": "2026-12-04"
+      }
     },
     {
       "id": "cocora-parceros",
@@ -85,13 +178,30 @@
       "location": "Quindío, con salida desde Pereira",
       "description": "Visita las palmas de cera del Valle de Cocora y recorre los pueblos cafeteros de Salento y Filandia.",
       "duration": "8–10 horas",
-      "price": { "kind": "ask" },
-      "stops": ["Pereira", "Valle de Cocora", "Salento", "Filandia", "Pereira"],
+      "price": {
+        "kind": "ask"
+      },
+      "stops": [
+        "Pereira",
+        "Valle de Cocora",
+        "Salento",
+        "Filandia",
+        "Pereira"
+      ],
       "image": "/images/cocora.jpg",
       "sourceUrl": "https://parcerosgroup.com/tour-valle-de-cocora-salento-filandia-desde-pereira/",
       "mapQuery": "Valle de Cocora, Salento, Quindío, Colombia",
       "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sValle+de+Cocora,+Salento,+Quind%C3%ADo,+Colombia!6i12!3m1!1ses!5m1!1ses",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-29",
+      "regionId": "eje-cafetero",
+      "rating": {
+        "source": "Google Maps",
+        "place": "Valle de Cocora",
+        "value": 4.8,
+        "count": 26694,
+        "url": "https://www.google.com/maps/place/Valle+de+Cocora/@4.637712,-75.48907,17z",
+        "checkedAt": "2026-12-04"
+      }
     },
     {
       "id": "laguna-verde",
@@ -101,13 +211,32 @@
       "location": "Parque Nacional Natural Los Nevados",
       "description": "Explora el páramo de Los Nevados en un recorrido de alta montaña hasta el mirador de Laguna Verde.",
       "duration": "1 día",
-      "price": { "kind": "from", "amount": 439000, "minGroup": 4, "surcharge": 49000 },
-      "stops": ["Pereira", "Centro de Visitantes El Cisne", "Mirador de Laguna Verde", "Pereira"],
+      "price": {
+        "kind": "from",
+        "amount": 439000,
+        "minGroup": 4,
+        "surcharge": 49000
+      },
+      "stops": [
+        "Pereira",
+        "Centro de Visitantes El Cisne",
+        "Mirador de Laguna Verde",
+        "Pereira"
+      ],
       "image": "/images/nevados.jpg",
       "sourceUrl": "https://territorioexplora.com.co/turismo-nevado-santa-isabel-2/",
       "mapQuery": "Centro de Visitantes El Cisne, Parque Nacional Natural Los Nevados, Colombia",
       "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sCentro+de+Visitantes+El+Cisne,+Parque+Nacional+Natural+Los+Nevados,+Colombia!6i12!3m1!1ses!5m1!1ses",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-29",
+      "regionId": "eje-cafetero",
+      "rating": {
+        "source": "Google Maps",
+        "place": "Parque Nacional Natural Los Nevados",
+        "value": 4.8,
+        "count": 4444,
+        "url": "https://www.google.com/maps/search/Parque+Nacional+Natural+Los+Nevados",
+        "checkedAt": "2026-12-04"
+      }
     },
     {
       "id": "laguna-otun",
@@ -118,13 +247,221 @@
       "description": "Excursión privada por el páramo hasta el mirador de la Laguna del Otún, con recogida en Pereira o Manizales.",
       "duration": "1 día",
       "capacity": 12,
-      "price": { "kind": "tiers", "rates": [1620000, 960000, 750000, 610000] },
-      "stops": ["Pereira", "Potosí", "Mirador La Asomadera", "Pereira"],
+      "price": {
+        "kind": "tiers",
+        "rates": [
+          1620000,
+          960000,
+          750000,
+          610000
+        ]
+      },
+      "stops": [
+        "Pereira",
+        "Potosí",
+        "Mirador La Asomadera",
+        "Pereira"
+      ],
       "image": "/images/laguna-otun.jpg",
       "sourceUrl": "https://www.elsendero.com.co/trekking-colombia/laguna-del-otun-hike",
       "mapQuery": "Laguna del Otún, Risaralda, Colombia",
       "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sLaguna+del+Ot%C3%BAn,+Risaralda,+Colombia!6i12!3m1!1ses!5m1!1ses",
-      "checkedAt": "2026-11-29"
+      "checkedAt": "2026-11-29",
+      "regionId": "eje-cafetero",
+      "rating": {
+        "source": "Google Maps",
+        "place": "Laguna del Otún",
+        "value": 4.9,
+        "count": 165,
+        "url": "https://www.google.com/maps/place/Laguna+del+Ot%C3%BAn/@4.781319,-75.4150551,15z",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "rosario-4-islas",
+      "operatorId": "cartagena-tours",
+      "regionId": "cartagena",
+      "title": "Tour 4 Islas del Rosario",
+      "category": "Playa y mar",
+      "location": "Islas del Rosario y Barú, Bolívar",
+      "description": "Bus a Barú y lancha por las Islas del Rosario, con snorkel en el arrecife, Isla Cholón, Agua Azul y almuerzo en Playa Tranquila.",
+      "duration": "Día completo, 8:00 a 15:30",
+      "price": {
+        "kind": "from",
+        "amount": 180000
+      },
+      "priceNote": "No incluye la entrada al Oceanario ni bebidas en las islas.",
+      "stops": [
+        "Cartagena",
+        "Barú",
+        "Islas del Rosario",
+        "Isla Cholón",
+        "Agua Azul",
+        "Playa Tranquila"
+      ],
+      "image": "/images/rosario.jpg",
+      "sourceUrl": "https://cartagena-tours.co/tour-4-islas-del-rosario-cartagena/",
+      "mapQuery": "Islas del Rosario, Cartagena, Bolívar, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sIslas+del+Rosario,+Cartagena,+Bol%C3%ADvar,+Colombia!6i11!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-12-04",
+      "rating": {
+        "source": "Google Maps",
+        "place": "Islas del Rosario",
+        "value": 4.4,
+        "count": 331,
+        "url": "https://www.google.com/maps/place/Islas+del+Rosario/@10.1970132,-75.7604001,13z",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "guatape-penol",
+      "operatorId": "colombia-de-lujo",
+      "regionId": "antioquia",
+      "title": "Guatapé y Piedra del Peñol",
+      "category": "Pueblos y paisaje",
+      "location": "Guatapé y El Peñol, Antioquia",
+      "description": "Día en el embalse: Piedra del Peñol, el pueblo de El Peñol, las calles de zócalos de Guatapé y paseo en lancha, con desayuno y almuerzo.",
+      "duration": "10 horas",
+      "price": {
+        "kind": "from",
+        "amount": 135000
+      },
+      "priceNote": "El ascenso a la Piedra del Peñol se paga aparte en taquilla.",
+      "stops": [
+        "Medellín",
+        "Marinilla",
+        "El Peñol",
+        "Piedra del Peñol",
+        "Guatapé",
+        "Paseo en lancha por la represa"
+      ],
+      "image": "/images/guatape.jpg",
+      "sourceUrl": "https://www.colombiadelujo.com/toures/tour-guatape/",
+      "mapQuery": "Piedra del Peñol, Guatapé, Antioquia, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sPiedra+del+Pe%C3%B1ol,+Guatap%C3%A9,+Antioquia,+Colombia!6i11!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-12-04",
+      "rating": {
+        "source": "Google Maps",
+        "place": "Piedra del Peñol",
+        "value": 4.7,
+        "count": 4719,
+        "url": "https://www.google.com/maps/place/Piedra+del+Pe%C3%B1ol/@6.2236109,-75.178333,15z",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "playa-cristal",
+      "operatorId": "chez-boaz",
+      "regionId": "santa-marta",
+      "title": "Playa Cristal en lancha",
+      "category": "Playa y mar",
+      "location": "Parque Nacional Natural Tayrona, Magdalena",
+      "description": "Lancha desde la bahía de Santa Marta hasta Playa Cristal, en el Tayrona, para nadar y hacer snorkel. Incluye el seguro del parque.",
+      "duration": "Día completo, 10:00 a 16:00",
+      "price": {
+        "kind": "from",
+        "amount": 160000
+      },
+      "priceNote": "No incluye almuerzo ni bebidas. Menores de 5 años pagan solo el seguro del parque.",
+      "stops": [
+        "Bahía de Santa Marta",
+        "Playa Cristal",
+        "Regreso a Taganga o Santa Marta"
+      ],
+      "image": "/images/playa-cristal.jpg",
+      "sourceUrl": "https://chezboaztours.com/tours/tour-playa-cristal-santa-marta/",
+      "mapQuery": "Playa Cristal, Parque Tayrona, Magdalena, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sPlaya+Cristal,+Parque+Tayrona,+Magdalena,+Colombia!6i11!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-12-04",
+      "rating": {
+        "source": "Google Maps",
+        "place": "Parque Nacional Natural Tayrona",
+        "value": 4.7,
+        "count": 25805,
+        "url": "https://www.google.com/maps/place/Parque+Nacional+Natural+Tayrona/@11.3064409,-74.0657561,17z",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "johnny-cay-acuario",
+      "operatorId": "awm-johnnycay",
+      "regionId": "san-andres",
+      "title": "Johnny Cay y Acuario",
+      "category": "Playa y mar",
+      "location": "Isla de San Andrés",
+      "description": "Recorrido en lancha por dos cayos: la playa y el parque regional de Johnny Cay, y el sector del Acuario (Rose Cay).",
+      "duration": "Horario según confirmación",
+      "price": {
+        "kind": "from",
+        "amount": 85000
+      },
+      "priceNote": "Confirma si incluye el ingreso al parque Johnny Cay y las tasas de muelle.",
+      "stops": [
+        "Muelle de San Andrés",
+        "Johnny Cay",
+        "Acuario (Rose Cay)",
+        "Muelle de San Andrés"
+      ],
+      "image": "/images/johnny-cay.jpg",
+      "sourceUrl": "https://johnnycay.com/tour/johnny-cay-tour-acuario-san-andres",
+      "mapQuery": "Johnny Cay, San Andrés, Colombia",
+      "mapEmbedUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sJohnny+Cay,+San+Andr%C3%A9s,+Colombia!6i11!3m1!1ses!5m1!1ses",
+      "checkedAt": "2026-12-04",
+      "rating": {
+        "source": "Google Maps",
+        "place": "Johnny Cay (Islote Sucre)",
+        "value": 4.5,
+        "count": 210,
+        "url": "https://www.google.com/maps/place/Islote+Sucre/@12.5999998,-81.689722,15z",
+        "checkedAt": "2026-12-04"
+      }
+    }
+  ],
+  "regions": [
+    {
+      "id": "eje-cafetero",
+      "name": "Eje Cafetero",
+      "hub": "Pereira",
+      "lat": 4.8133,
+      "lon": -75.6961,
+      "image": "/images/cocora.jpg",
+      "blurb": "Bosque de niebla, palmas de cera, termales y páramo, a pocas horas de Pereira."
+    },
+    {
+      "id": "antioquia",
+      "name": "Antioquia",
+      "hub": "Medellín",
+      "lat": 6.2442,
+      "lon": -75.5812,
+      "image": "/images/guatape.jpg",
+      "blurb": "Pueblos de zócalos y el embalse de Guatapé, a unas dos horas de Medellín."
+    },
+    {
+      "id": "cartagena",
+      "name": "Cartagena",
+      "hub": "Cartagena",
+      "lat": 10.391,
+      "lon": -75.4794,
+      "image": "/images/rosario.jpg",
+      "blurb": "Islas del Rosario y Barú: arrecife, agua clara y lancha desde la costa."
+    },
+    {
+      "id": "santa-marta",
+      "name": "Santa Marta",
+      "hub": "Santa Marta",
+      "lat": 11.2408,
+      "lon": -74.199,
+      "image": "/images/playa-cristal.jpg",
+      "blurb": "El Parque Tayrona, donde la Sierra Nevada baja hasta el mar Caribe."
+    },
+    {
+      "id": "san-andres",
+      "name": "San Andrés",
+      "hub": "San Andrés",
+      "lat": 12.5847,
+      "lon": -81.7006,
+      "image": "/images/johnny-cay.jpg",
+      "blurb": "El mar de siete colores y sus cayos, en el Caribe insular."
     }
   ]
 }

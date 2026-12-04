@@ -1,13 +1,17 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import catalog from '../src/marketCatalog.json' with { type: 'json' };
-import { buildQuoteUrl, formatCop, getCardPrice, getQuotePrice } from '../src/marketQuotes.mjs';
+import { buildQuoteUrl, formatCop, getCardPrice, getQuotePrice, PRICE_BANDS, priceBand } from '../src/marketQuotes.mjs';
 
 const officialPhones = {
   cattleya: '573134979071',
   parceros: '573115459809',
   territorio: '573113737459',
   sendero: '573013130648',
+  'cartagena-tours': '573019719967',
+  'colombia-de-lujo': '573103968381',
+  'chez-boaz': '573247387957',
+  'awm-johnnycay': '573337694175',
 };
 
 const publishedTiers = {
@@ -20,8 +24,8 @@ const publishedTiers = {
 test('each tour has its own operator source and opens that operator’s WhatsApp', () => {
   const operators = new Map(catalog.operators.map((operator) => [operator.id, operator]));
   assert.equal(operators.size, Object.keys(officialPhones).length);
-  assert.equal(catalog.tours.length, 6);
-  assert.equal(new Set(catalog.tours.map((tour) => tour.id)).size, 6);
+  assert.equal(catalog.tours.length, 10);
+  assert.equal(new Set(catalog.tours.map((tour) => tour.id)).size, 10);
   for (const tour of catalog.tours) {
     const operator = operators.get(tour.operatorId);
     assert.ok(operator);
@@ -29,7 +33,11 @@ test('each tour has its own operator source and opens that operator’s WhatsApp
     assert.equal(new URL(operator.contactSourceUrl).protocol, 'https:');
     assert.equal(new URL(tour.sourceUrl).protocol, 'https:');
     assert.match(tour.mapQuery, /Colombia/);
-    assert.equal(tour.checkedAt, '2026-11-29');
+    const map = new URL(tour.mapEmbedUrl);
+    assert.equal(map.origin, 'https://www.google.com');
+    assert.equal(map.pathname, '/maps/embed');
+    assert.ok(map.searchParams.has('pb'));
+    assert.ok(['2026-11-29', '2026-12-04'].includes(tour.checkedAt));
     const url = new URL(buildQuoteUrl(operator, tour.title, 2, '2026-12-14'));
     assert.equal(url.origin, 'https://wa.me');
     assert.equal(url.pathname, '/' + officialPhones[tour.operatorId]);
@@ -88,4 +96,25 @@ test('invalid operator, group, date and price inputs fail closed', () => {
   const draft = new URL(buildQuoteUrl(valid, 'Cascada Los Frailes', 1)).searchParams.get('text');
   assert.match(draft, /para 1 persona\./);
   assert.doesNotMatch(draft, /fecha|COP|280\.000/);
+});
+
+test('starting rates without a group minimum stay "from" prices for every group size', () => {
+  const published = { 'rosario-4-islas': 180000, 'guatape-penol': 135000, 'playa-cristal': 160000, 'johnny-cay-acuario': 85000 };
+  for (const [id, amount] of Object.entries(published)) {
+    const { price } = catalog.tours.find((tour) => tour.id === id);
+    const card = { kind: 'from', amount, minGroup: null, surcharge: null };
+    assert.deepEqual(getCardPrice(price), card);
+    for (const travelers of [1, 6, 12]) assert.deepEqual(getQuotePrice(price, travelers), card);
+  }
+  assert.throws(() => getCardPrice({ kind: 'from', amount: 1000, minGroup: 0 }), RangeError);
+});
+
+test('price bands sort every tour by its lowest published rate per person', () => {
+  assert.equal(priceBand({ kind: 'from', amount: 200000 }), 'low');
+  assert.equal(priceBand({ kind: 'from', amount: 200001 }), 'mid');
+  assert.equal(priceBand({ kind: 'from', amount: 400000 }), 'mid');
+  assert.equal(priceBand({ kind: 'from', amount: 400001 }), 'high');
+  assert.equal(priceBand({ kind: 'ask' }), 'ask');
+  const ids = new Set([...PRICE_BANDS.map((band) => band.id), 'ask']);
+  for (const tour of catalog.tours) assert.ok(ids.has(priceBand(tour.price)), tour.id);
 });

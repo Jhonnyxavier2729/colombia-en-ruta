@@ -1,0 +1,40 @@
+{
+  "categories": {
+    "Naturaleza": "Natureza",
+    "Café y descanso": "Café e descanso",
+    "Pueblos y paisaje": "Cidades e paisagens",
+    "Alta montaña": "Alta montanha",
+    "Playa y mar": "Praia e mar"
+  },
+  "regions": {
+    "eje-cafetero": { "name": "Eixo Cafeeiro", "blurb": "Floresta de neblina, palmeiras-de-cera, termas e páramo, a poucas horas de Pereira." },
+    "antioquia": { "name": "Antioquia", "blurb": "Cidades de rodapés coloridos e a represa de Guatapé, a cerca de duas horas de Medellín." },
+    "cartagena": { "name": "Cartagena", "blurb": "Ilhas do Rosário e Barú: recife, água cristalina e lancha a partir da costa." },
+    "santa-marta": { "name": "Santa Marta", "blurb": "O Parque Tayrona, onde a Serra Nevada desce até o mar do Caribe." },
+    "san-andres": { "name": "San Andrés", "blurb": "O mar de sete cores e suas ilhotas, no Caribe insular." }
+  },
+  "tours": {
+    "frailes": { "title": "Cachoeira Los Frailes", "location": "Bacia alta do rio Otún", "description": "Uma caminhada pela floresta subandina de La Suiza até a Cachoeira Los Frailes.", "duration": "7 horas" },
+    "pastora": { "title": "Passeio La Pastora", "location": "Parque Regional Natural Ucumarí", "description": "Caminhe pela floresta andina de El Cedral até La Pastora, no Parque Regional Natural Ucumarí.", "duration": "7 horas" },
+    "cafe-termales": { "title": "Café e termas", "location": "Dosquebradas e Santa Rosa de Cabal", "description": "Uma visita à fazenda de café Vista Hermosa combinada com uma parada nas termas de Santa Rosa de Cabal.", "duration": "7 horas", "stops": ["Pereira", "Fazenda Vista Hermosa (Dosquebradas)", "Termas de Santa Rosa de Cabal", "Pereira"] },
+    "cocora-parceros": { "title": "Vale de Cocora, Salento e Filandia", "location": "Quindío, com saída de Pereira", "description": "Veja as palmeiras-de-cera do Vale de Cocora e percorra as cidades cafeeiras de Salento e Filandia.", "duration": "8–10 horas", "stops": ["Pereira", "Vale de Cocora", "Salento", "Filandia", "Pereira"] },
+    "laguna-verde": { "title": "Laguna Verde, PNN Los Nevados", "location": "Parque Nacional Natural Los Nevados", "description": "Explore o páramo de Los Nevados em um passeio de alta montanha até o mirante da Laguna Verde.", "duration": "1 dia", "stops": ["Pereira", "Centro de Visitantes El Cisne", "Mirante da Laguna Verde", "Pereira"] },
+    "laguna-otun": { "title": "Lagoa do Otún em Los Nevados", "location": "Parque Nacional Natural Los Nevados", "description": "Excursão privada pelo páramo até o mirante da Lagoa do Otún, com busca em Pereira ou Manizales.", "duration": "1 dia", "stops": ["Pereira", "Potosí", "Mirante La Asomadera", "Pereira"] },
+    "rosario-4-islas": { "title": "Passeio 4 Ilhas do Rosário", "location": "Ilhas do Rosário e Barú, Bolívar", "description": "Ônibus até Barú e lancha pelas Ilhas do Rosário, com snorkel no recife, Isla Cholón, Agua Azul e almoço em Playa Tranquila.", "duration": "Dia inteiro, 8:00 às 15:30", "priceNote": "Não inclui a entrada no Oceanário nem bebidas nas ilhas.", "stops": ["Cartagena", "Barú", "Ilhas do Rosário", "Isla Cholón", "Agua Azul", "Playa Tranquila"] },
+    "guatape-penol": { "title": "Guatapé e Pedra do Peñol", "location": "Guatapé e El Peñol, Antioquia", "description": "Um dia na represa: Pedra do Peñol, a cidade de El Peñol, as ruas de rodapés coloridos de Guatapé e passeio de lancha, com café da manhã e almoço.", "duration": "10 horas", "priceNote": "A subida à Pedra do Peñol é paga à parte na bilheteria.", "stops": ["Medellín", "Marinilla", "El Peñol", "Pedra do Peñol", "Guatapé", "Passeio de lancha pela represa"] },
+    "playa-cristal": { "title": "Playa Cristal de lancha", "location": "Parque Nacional Natural Tayrona, Magdalena", "description": "Lancha da baía de Santa Marta até Playa Cristal, no Tayrona, para nadar e fazer snorkel. Inclui o seguro do parque.", "duration": "Dia inteiro, 10:00 às 16:00", "priceNote": "Não inclui almoço nem bebidas. Menores de 5 anos pagam só o seguro do parque.", "stops": ["Baía de Santa Marta", "Playa Cristal", "Volta a Taganga ou Santa Marta"] },
+    "johnny-cay-acuario": { "title": "Johnny Cay e Aquário", "location": "Ilha de San Andrés", "description": "Passeio de lancha por duas ilhotas: a praia e o parque regional de Johnny Cay, e o setor do Aquário (Rose Cay).", "duration": "Horário conforme confirmação", "priceNote": "Confirme se a entrada no parque Johnny Cay e as taxas de píer estão incluídas.", "stops": ["Píer de San Andrés", "Johnny Cay", "Aquário (Rose Cay)", "Píer de San Andrés"] }
+  },
+  "photos": {
+    "frailes": { "caption": "Trilha do Santuário Otún Quimbaya (referência regional)", "alt": "Trilha entre árvores do Santuário Otún Quimbaya" },
+    "pastora": { "caption": "Jacu-de-cauca em Otún Quimbaya, fauna da região", "alt": "Jacu-de-cauca entre a vegetação do Santuário Otún Quimbaya" },
+    "cafe-termales": { "caption": "Termas de Santa Rosa de Cabal", "alt": "Cachoeira das termas entre encostas cobertas de vegetação" },
+    "cocora-parceros": { "caption": "Vale de Cocora (imagem de referência)", "alt": "Palmeiras-de-cera na paisagem do Vale de Cocora" },
+    "laguna-verde": { "caption": "Parque Nacional Natural Los Nevados (referência regional, não é a Laguna Verde)", "alt": "Paisagem de montanha do Parque Nacional Natural Los Nevados" },
+    "laguna-otun": { "caption": "Lagoa do Otún (imagem de referência)", "alt": "Lagoa de alta montanha cercada de páramo" },
+    "rosario-4-islas": { "caption": "Ilhas do Rosário (imagem de referência)", "alt": "Pequena ilha com palmeiras no mar calmo das Ilhas do Rosário" },
+    "guatape-penol": { "caption": "Pedra e represa do Peñol vistas de drone", "alt": "Vista aérea da Pedra do Peñol com sua escada, cercada pela represa de Guatapé" },
+    "playa-cristal": { "caption": "Playa Cristal, Parque Tayrona", "alt": "Baía de Playa Cristal com lanchas e morros verdes, vista entre cactos" },
+    "johnny-cay-acuario": { "caption": "Johnny Cay visto do mar", "alt": "Ilhota com palmeiras cercada de água turquesa em San Andrés" }
+  }
+}

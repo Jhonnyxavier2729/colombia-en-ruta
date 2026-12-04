@@ -1,0 +1,138 @@
+{
+  "/images/cocora.jpg": [
+    {
+      "src": "/images/optimized/cocora-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/cocora-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/optimized/cocora-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/images/guatape.jpg": [
+    {
+      "src": "/images/optimized/guatape-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/guatape-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/optimized/guatape-1440.webp",
+      "width": 1440
+    }
+  ],
+  "/images/johnny-cay.jpg": [
+    {
+      "src": "/images/optimized/johnny-cay-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/johnny-cay-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/optimized/johnny-cay-1440.webp",
+      "width": 1440
+    }
+  ],
+  "/images/laguna-otun.jpg": [
+    {
+      "src": "/images/optimized/laguna-otun-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/laguna-otun-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/optimized/laguna-otun-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/images/nevados.jpg": [
+    {
+      "src": "/images/optimized/nevados-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/nevados-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/optimized/nevados-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/images/otun.jpg": [
+    {
+      "src": "/images/optimized/otun-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/otun-960.webp",
+      "width": 960
+    }
+  ],
+  "/images/playa-cristal.jpg": [
+    {
+      "src": "/images/optimized/playa-cristal-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/playa-cristal-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/optimized/playa-cristal-1440.webp",
+      "width": 1440
+    }
+  ],
+  "/images/rosario.jpg": [
+    {
+      "src": "/images/optimized/rosario-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/rosario-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/optimized/rosario-1440.webp",
+      "width": 1440
+    }
+  ],
+  "/images/thermals.jpg": [
+    {
+      "src": "/images/optimized/thermals-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/thermals-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/optimized/thermals-1280.webp",
+      "width": 1280
+    }
+  ],
+  "/images/wildlife.jpg": [
+    {
+      "src": "/images/optimized/wildlife-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/images/optimized/wildlife-960.webp",
+      "width": 960
+    },
+    {
+      "src": "/images/optimized/wildlife-1440.webp",
+      "width": 1440
+    }
+  ]
+}

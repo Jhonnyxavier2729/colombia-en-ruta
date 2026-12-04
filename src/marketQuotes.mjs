@@ -5,6 +5,7 @@ const cop = new Intl.NumberFormat('es-CO', {
 });
 
 /**
+ * A "from" price may omit minGroup when the operator publishes a starting rate with no group minimum.
  * @typedef {{ kind: string, rates?: readonly number[], amount?: number, minGroup?: number, surcharge?: number }} ListedPrice
  * @typedef {{ kind: 'from' | 'exact' | 'ask', amount: number | null, minGroup: number | null, surcharge: number | null }} PriceQuote
  */
@@ -52,13 +53,30 @@ export function getCardPrice(price) {
   if (price.kind === 'ask') return consultationPrice();
   if (price.kind !== 'from') throw new TypeError('Unknown published price type.');
 
-  const { amount, minGroup, surcharge = null } = price;
+  const { amount, minGroup = null, surcharge = null } = price;
   if (typeof amount !== 'number' || !Number.isInteger(amount) || amount <= 0 ||
-      typeof minGroup !== 'number' || !Number.isInteger(minGroup) || minGroup < 1 || minGroup > 12 ||
+      (minGroup !== null && (typeof minGroup !== 'number' || !Number.isInteger(minGroup) || minGroup < 1 || minGroup > 12)) ||
       (surcharge !== null && (!Number.isInteger(surcharge) || surcharge <= 0))) {
     throw new RangeError('Expected a valid starting rate, group minimum, and optional surcharge.');
   }
   return { kind: 'from', amount, minGroup, surcharge };
+}
+
+/**
+ * Price filter bands, by the lowest published rate per person (COP).
+ * `max` is inclusive; tours without a published rate fall in 'ask'.
+ */
+export const PRICE_BANDS = /** @type {const} */ ([
+  { id: 'low', min: 0, max: 200000 },
+  { id: 'mid', min: 200001, max: 400000 },
+  { id: 'high', min: 400001, max: Infinity },
+]);
+
+/** @param {ListedPrice} price @returns {'low' | 'mid' | 'high' | 'ask'} */
+export function priceBand(price) {
+  const { amount } = getCardPrice(price);
+  if (amount === null) return 'ask';
+  return PRICE_BANDS.find((band) => amount >= band.min && amount <= band.max)?.id ?? 'high';
 }
 
 /** @param {ListedPrice} price @param {number} travelers @param {number} [capacity] @returns {PriceQuote} */
