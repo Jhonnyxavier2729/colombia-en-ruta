@@ -113,7 +113,6 @@ export default function Header() {
   ] as const;
   return (
     <header className="masthead" id="inicio">
-      <a className="skip-link" href="#contenido">{t('skip')}</a>
       <div className="shell masthead-inner">
         <Brand />
         <div className="masthead-end">

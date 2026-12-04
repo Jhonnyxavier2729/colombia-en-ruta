@@ -50,23 +50,13 @@ button:disabled { cursor: not-allowed; opacity: .6; }
 [id] { scroll-margin-top: 1.5rem; }
 ::selection { color: var(--forest); background: var(--lime); }
 
-.sr-only, .skip-link:not(:focus) {
+.sr-only {
   position: absolute;
   width: 1px;
   height: 1px;
   overflow: hidden;
   clip-path: inset(50%);
   white-space: nowrap;
-}
-.skip-link:focus {
-  position: absolute;
-  z-index: 9;
-  top: .75rem;
-  left: .75rem;
-  padding: .75rem 1rem;
-  border-radius: var(--radius-control);
-  color: #fff;
-  background: var(--forest);
 }
 
 .shell { width: min(100% - 4rem, 1240px); margin-inline: auto; }

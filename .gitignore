@@ -4,3 +4,4 @@ dist/
 *.local.log
 npm-debug.log*
 .claude/
+odd/
