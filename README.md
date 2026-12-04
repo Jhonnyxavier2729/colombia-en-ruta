@@ -1,39 +1,66 @@
 # Colombia en Ruta
 
-Independent catalog of tours run by local agencies across Colombia: Eje Cafetero, Antioquia, Cartagena, Santa Marta and San Andrés. Built with React, TypeScript and Vite. It is not affiliated with the listed operators and does not process reservations or payments.
+![Colombia en Ruta: tours from local agencies across Colombia](docs/portfolio/colombiaenruta-portada-1920.png)
 
-## Local development
+**Colombia en Ruta** is a catalog of tours run by local agencies across Colombia. It brings together 10 tours from 8 agencies in five regions (Eje Cafetero, Antioquia, Cartagena, Santa Marta and San Andrés) with the rates each agency publishes, the stops of each route and a direct WhatsApp contact with whoever runs it. It is an independent catalog: it is not affiliated with the agencies and it does not take reservations or payments.
 
-Requires Node.js 22.12+ and npm.
+## Try it
 
-```sh
+**[colombia-en-ruta.vercel.app](https://colombia-en-ruta.vercel.app)**
+
+No sign-up needed. The site opens in English; switch to Spanish or Portuguese with the flag in the header.
+
+## What is it for?
+
+- **Compare before you write to anyone.** Price, duration, stops and agency for every tour, side by side on one page.
+- **Talk to the agency directly.** Each tour links to its own operator's WhatsApp, with no middleman and no commission.
+- **Know what you would pay.** Pick the group size and date, and the site shows the rate that applies and its conditions.
+- **Trust the information.** Every rate, contact and photo comes from a first-party source listed in [SOURCES.md](SOURCES.md).
+
+## Features
+
+- **3D map of Colombia:** a low-poly relief with a pin per region. It follows the destination carousel on its own, and clicking a pin or a card jumps there.
+- **Most popular destinations:** a carousel ranked by each destination's Google Maps rating, weighted by its number of reviews.
+- **Catalog:** six tours per page, with filters by category, region, agency and price per person.
+- **Rates as published:** per person by group size, "from" a starting price, or on request when the agency does not publish one.
+- **Quote:** choose a tour, the number of travelers and a date; the site prepares a WhatsApp message for the agency, which you decide whether to send. The message is always in Spanish, the agencies' language.
+- **Route explorer:** the stops of each tour and its destination on Google Maps.
+- **Three languages:** English, Spanish and Portuguese, including every tour, region and photo caption. The site remembers your choice.
+- **Works on your phone:** every section adapts to small displays, and the map never gets in the way of scrolling on a touch screen.
+- **Accessible:** keyboard navigation, reduced-motion support and a plain SVG map when 3D is not available.
+
+## A trip with Colombia en Ruta
+
+1. **You explore.** The map and the carousel show the most popular destination in each region.
+2. **You compare.** You filter the catalog by region, category, agency or price and open the tours you like.
+3. **You quote and write.** You choose your group and date, see the rate that applies and send the message to the agency on WhatsApp.
+
+## Run it locally
+
+Requires Node 22.12 or later and npm.
+
+```bash
 npm ci
 npm run dev
-npm test
-npm run build
-npm run preview
-npm run images   # regenerate WebP variants after adding or replacing a photo
-npm run map      # regenerate the Colombia outline used by the map
 ```
 
-The catalog uses first-party published rates when available; otherwise, it marks the price as a direct inquiry. Each experience links to its operator's publicly listed WhatsApp number, and the visitor decides whether to send the prepared draft. The draft is always written in Spanish, the operators' language. Google Maps locations are destination references, not turn-by-turn routes. See [SOURCES.md](./SOURCES.md) for rates, source links, and photo licenses.
+The site runs at `http://localhost:5173`. `npm test` runs the tests and `npm run build` creates the production build. It is built with React 19, TypeScript and Vite; the 3D map uses Three.js.
 
-## Map hero
+After adding or replacing a photo in `public/images`, run `npm run images` to create its WebP versions.
 
-The top of the page shows a 3D map of Colombia and, under it, a horizontal carousel of the most popular destination in each region. The carousel slides on its own every six seconds and the map follows it; clicking a card or a pin jumps there. It slides one card at a time in an endless loop and holds still only while a card has keyboard focus, while it is off-screen, and with reduced motion. Popularity is the Google Maps rating of each tour's destination (not of the operator), weighted by review count; the figures, links and check date live in each tour's `rating` field. It follows the motion and 3D research in `../pereira-motion-3d-stack.md`:
+## Under the hood
 
-- All text, links and region buttons are plain HTML and work without WebGL.
-- An SVG map is shown first as a poster. It stays as the fallback when WebGL is unavailable or the 3D module fails to load.
-- The 3D module (Three.js) loads only after the visitor first moves the pointer, touches, scrolls or types, and only while the hero is near the viewport, so it never competes with the first paint. The relief geometry is built in a Web Worker (`src/map3d/relief.worker.ts`), and the idle sway renders at about 30 fps.
-- Three.js loads in its own chunk (`src/map3d/createColombiaScene.ts`) only once the section is near the viewport.
-- The relief is a stylized low-poly model built in code (`src/map3d/terrain.ts`): heights come from hand-placed ridge lines for the three Andean cordilleras and the Sierra Nevada de Santa Marta, not from elevation data. It is illustrative, not elevation data.
-- With motion allowed, the view sways slowly, follows the mouse on desktop and the active pin pulses. The render loop pauses whenever the map is off-screen or the tab is hidden. With reduced motion, it renders only when the selected region changes and the camera jumps instead of flying. Pixel ratio is capped at 1.5, and resources are released on unmount.
-- The canvas ignores pointer input, so touch scrolling is never captured. The pins have small HTML buttons on top for mouse users; the region picker remains the accessible control.
+- **The 3D map loads only when needed.** The page first shows an SVG map; Three.js loads in its own file after the visitor first moves the pointer, touches, scrolls or types. The relief is built in a Web Worker so the page never freezes, and the map stops rendering when it is off-screen.
+- **The relief is illustrative.** Heights come from hand-placed ridge lines for the three Andean cordilleras and the Sierra Nevada de Santa Marta, not from elevation data.
+- **Translations are tested.** Interface text lives in `src/i18n/ui.*.json` and catalog content in `src/i18n/content.*.json`; a test fails if any key or tour is missing a translation.
+- **Images are optimized.** Photos are served as resized WebP files through `srcset`, with the original JPEG as a fallback.
 
-## Languages
+## Credits
 
-The interface and catalog content are available in Spanish, English and Portuguese. English is the default; the visitor's saved choice wins on later visits. The flag dropdown in the header (Colombia for Spanish, the United States for English, Brazil for Portuguese) changes the whole page and remembers the choice. UI strings live in `src/i18n/ui.*.json`. Translations of tours, regions, categories and photo captions live in `src/i18n/content.*.json`. Tests check that every key and every catalog item is translated.
+- Logo: original (`public/mark.svg`).
+- Photos: licensed images, with their authors and licenses listed in [SOURCES.md](SOURCES.md).
+- Typeface: Archivo, under the SIL Open Font License (`public/licenses`).
 
-## Images
+## Author
 
-Photos live in `public/images` as the original licensed JPEGs. `npm run images` (sharp) writes resized WebP copies to `public/images/optimized` and the size list to `src/imageManifest.json`; the page serves those through `srcset`, with the JPEG as fallback. A test fails if a catalog photo has no generated variants.
+- **Jhonny Ramirez**: [@jhonnyxavier2729](https://github.com/jhonnyxavier2729)
